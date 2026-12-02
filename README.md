@@ -5,6 +5,7 @@ Monthly threat intelligence reports and incident case studies from an internet-f
 
 | Published | Covers | Report | Highlights |
 |---|---|---|---|
+| December 2026 | November 2026 | [Honeypot Threat Report: December 2026](reports/2026/12-December/honeypot-threat-report-2026-12.pdf) | Remote Desktop (RDP) drew the most decoy interactions. SNMP is being swept at enormous scale. One hosting network supplied a huge number of sources |
 | November 2026 | October 2026 | [Honeypot Threat Report: November 2026](reports/2026/11-November/honeypot-threat-report-2026-11.pdf) | Remote Desktop (RDP) is the single most hammered service. Weak passwords are still the whole game for SSH and Telnet. Once 'in', attackers moved fast |
 
 ## Case studies
