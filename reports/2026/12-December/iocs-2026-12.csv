@@ -1,0 +1,86 @@
+type,indicator,asn,as_org,country,count,context
+ipv4,82.202.172.42,AS29182,JSC IOT,Russia,10923510,"top source, mainly port 161"
+ipv4,94.26.88.138,AS201814,MEVSPACE sp. z o.o.,Bulgaria,4802590,"top source, mainly RDP"
+ipv4,194.180.48.135,AS201814,MEVSPACE sp. z o.o.,Germany,4051286,"top source, mainly RDP"
+ipv4,194.180.48.136,AS201814,MEVSPACE sp. z o.o.,Germany,3481635,"top source, mainly RDP"
+ipv4,94.26.88.135,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2475543,"top source, mainly RDP"
+ipv4,94.26.88.133,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2456693,"top source, mainly RDP"
+ipv4,94.26.88.134,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2437866,"top source, mainly RDP"
+ipv4,94.26.88.136,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2401350,"top source, mainly RDP"
+ipv4,94.26.88.131,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2374825,"top source, mainly RDP"
+ipv4,94.26.88.137,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2337625,"top source, mainly RDP"
+ipv4,94.26.88.130,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2335159,"top source, mainly RDP"
+ipv4,94.26.88.132,AS201814,MEVSPACE sp. z o.o.,Bulgaria,2290861,"top source, mainly RDP"
+ipv4,85.239.151.10,AS19318,"Interserver, Inc",Eritrea,1434954,"top source, mainly RDP"
+ipv4,95.214.55.223,AS201814,MEVSPACE sp. z o.o.,Poland,1431311,"top source, mainly RDP"
+ipv4,185.136.15.36,AS210328,AO ALMAZ,Kazakhstan,568224,"top source, mainly RDP"
+ipv4,45.141.233.12,AS201814,MEVSPACE sp. z o.o.,Bulgaria,496086,"top source, mainly RDP"
+ipv4,45.141.233.36,AS201814,MEVSPACE sp. z o.o.,Bulgaria,461672,"top source, mainly RDP"
+ipv4,173.239.211.81,AS206092,F.n.s. Holdings Limited,United States,365849,"top source, mainly RDP"
+ipv4,45.146.55.35,AS62240,Clouvider Limited,United States,311585,"top source, mainly RDP"
+ipv4,185.243.11.59,AS197540,netcup GmbH,Germany,293328,"top source, mainly port 161"
+ipv4,195.178.110.217,AS48090,Techoff Srv Limited,Bulgaria,,uploaded malware over SSH/SCP
+ipv4,195.178.110.228,AS48090,Techoff Srv Limited,Bulgaria,,uploaded malware over SSH/SCP
+ipv4,193.32.162.84,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,92.118.39.50,AS47890,Unmanaged Ltd,United States,,uploaded malware over SSH/SCP
+ipv4,92.118.39.14,AS47890,Unmanaged Ltd,United States,,uploaded malware over SSH/SCP
+ipv4,80.94.92.55,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,92.118.39.49,AS47890,Unmanaged Ltd,United States,,uploaded malware over SSH/SCP
+ipv4,92.118.39.77,AS47890,Unmanaged Ltd,United States,,uploaded malware over SSH/SCP
+ipv4,2.57.122.150,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,2.57.122.168,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,92.118.39.71,AS47890,Unmanaged Ltd,United States,,uploaded malware over SSH/SCP
+ipv4,2.57.122.209,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,160.119.66.206,AS49870,Alsycon B.V.,Seychelles,,uploaded malware over SSH/SCP
+ipv4,195.178.110.232,AS48090,Techoff Srv Limited,Bulgaria,,uploaded malware over SSH/SCP
+ipv4,2.57.122.76,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,80.94.92.234,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,77.90.185.20,AS213790,Limited Network LTD,Germany,,uploaded malware over SSH/SCP
+ipv4,195.178.110.227,AS48090,Techoff Srv Limited,Bulgaria,,uploaded malware over SSH/SCP
+ipv4,103.22.142.18,AS134674,TATA PLAY BROADBAND PRIVATE LIMITED,India,,uploaded malware over SSH/SCP
+ipv4,138.204.227.50,AS263915,Connectronic Servicos Ltda,Brazil,,uploaded malware over SSH/SCP
+ipv4,80.94.92.179,AS47890,Unmanaged Ltd,Romania,,uploaded malware over SSH/SCP
+ipv4,85.155.14.245,AS199457,SolidCore Hosting LTD,Germany,,uploaded malware over SSH/SCP
+ipv4,180.93.193.100,AS7602,Sai gon Postel Corporation,Vietnam,,uploaded malware over SSH/SCP
+ipv4,94.26.106.224,AS197170,TechTies Inc.,Germany,,uploaded malware over SSH/SCP
+sha256,a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125,,,,75,file uploaded over SSH/SCP as .16 by 13 IP(s)
+sha256,51dc07fb24b0702d53b99b7dcdf5bd3b2be402eb2ac4d8c46db28d39da77515a,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,fba55fd42a6cb14c417c3922d09fbcd105bdce13aff48ef908e6a201174a535d,,,,4,file uploaded over SSH/SCP as .b0s by 2 IP(s)
+sha256,2f0f34c202f8ed1c86848dedac217f3c0e0f1cd892ad171ff77d4a6a2f773881,,,,2,file uploaded over SSH/SCP as .16 by 2 IP(s)
+sha256,9fa061a2a90c76666b98a8b17c868ddcabc49f1a148127841d6b7b42ff3a8c2a,,,,2,file uploaded over SSH/SCP as .16 by 2 IP(s)
+sha256,46919129a8d515f22bb77963ad7b48517f789d2c58c724d07c038f249b8f441f,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,969f7e385a26f1dd429ef52b65f9604bc109d00c31f2a7624ed44c50060f4ed9,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,e809d312fca092e290f1fe2ce4e4bbe87b2abfa0fe0fef884bab3b2a6c57e7a3,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,c4267b376a0d4b9153ea0d44d5986cd469bd36beb3fd16dfe79c12148c54b5d1,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,39be6853a8204ce6455a373a6ffb4cb4672d4a62d90be69f7d6eeb66cda10b96,,,,27,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/39be6853a8204ce6455a373a6ffb4cb4672d4a62d90be69f7d6eeb66cda10b96 by 1 IP(s)
+sha256,25d276912d13fe510558f6e4382bd4cfd4b94cdfa84f5080dfee082cdc5fdcc4,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,9c1706f25c502852bbc7b7bb9477392e17d9e7f6e33c9aec3a8a7ffa04a74a6c,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,5f5c6ab2eb5b79a9ce1ca4560c7425c9cb6ccb2a37998d9f43217b84247a4c36,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,3f3a11bafabb1a35db913cfe51995f2e357d049e268860175876ae5a93d23892,,,,1,file uploaded over SSH/SCP as clean.sh by 1 IP(s)
+sha256,d70f917e35813a7ae323e6b2b539d6dbbfc3a3a6599f1fed93430b14ca08b141,,,,1,file uploaded over SSH/SCP as redtail.arm7 by 1 IP(s)
+sha256,d1cac82f44b54b0fd244a9e4122811e9ae108a197c7a65a20fd2e7552683e68e,,,,1,file uploaded over SSH/SCP as redtail.arm8 by 1 IP(s)
+sha256,8e1a67a5c03b3cd818f046c7a1605afccc0ee5ce437a0d099881f1872b54bc70,,,,1,file uploaded over SSH/SCP as redtail.i686 by 1 IP(s)
+sha256,3f3bf218089d1488617d37f8a5116bb2791eb39ce06a1b5bc9a4cdfe5e94dd39,,,,1,file uploaded over SSH/SCP as redtail.riscv by 1 IP(s)
+sha256,f0aa83bbbd2c75e2f71ec16029ee5fcfad59f3a8efa30a500b815f0f6c18d987,,,,1,file uploaded over SSH/SCP as redtail.x86_64 by 1 IP(s)
+sha256,1e70b63472772e3f5092ffe9c3573470e73590e6ab6d93fdcede1d368a5fd72d,,,,1,file uploaded over SSH/SCP as setup.sh by 1 IP(s)
+sha256,9066ac0e2cc708b8cf5ced8e5b7d9d754f848c5769521a2db252bf518616ef33,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,ccb54c893ebd9a3818b1278f1a8863b6efbb7d637a7774a4a1f45d9c798ff4f7,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,3102a25b1ff3c13468769f7fe38ebaf50cf6660e7a533e2bde723bc17b8f6e39,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,47a9c3264434f159b716f020214e39ff72edb169b31ab49bbae4f4c6eddc7eda,,,,1,file uploaded over SSH/SCP as .16 by 1 IP(s)
+sha256,a8db671b58d03320f807ff9ad14b11ba9ffa182576179df594b3a49a95719783,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/a8db671b58d03320f807ff9ad14b11ba9ffa182576179df594b3a49a95719783 by 2 IP(s)
+sha256,74965447f7f0a6dd5f43605feacf8459804c94974126b825ca239070495f4fbb,,,,22,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/74965447f7f0a6dd5f43605feacf8459804c94974126b825ca239070495f4fbb by 2 IP(s)
+sha256,4f368ff756decfd52580f2464a3cdc8cd748cd922e0df8c6e1338232f487755f,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/4f368ff756decfd52580f2464a3cdc8cd748cd922e0df8c6e1338232f487755f by 1 IP(s)
+sha256,058f7ed2906abc586eb5714e10d0f2614a6cc1988de2866bc96627a3b775863c,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/058f7ed2906abc586eb5714e10d0f2614a6cc1988de2866bc96627a3b775863c by 2 IP(s)
+sha256,3f4d5d7b06abd1dccce83f03c0a7598ef59a66bbf1872737396099c38a9df5c5,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/3f4d5d7b06abd1dccce83f03c0a7598ef59a66bbf1872737396099c38a9df5c5 by 1 IP(s)
+sha256,025671fa8e7a6e49a94fae7d5f8d2f4c78c6a300e3b7855b0335e1ab181efef1,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/025671fa8e7a6e49a94fae7d5f8d2f4c78c6a300e3b7855b0335e1ab181efef1 by 1 IP(s)
+sha256,76b391ad9930fd79585b528774e1b6c8fe6736171aeb01516c1b35919813bf39,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/76b391ad9930fd79585b528774e1b6c8fe6736171aeb01516c1b35919813bf39 by 1 IP(s)
+sha256,fa7847351bcc95e0ebac5260d9e23b3ee53044be797f0e266745a6dda1096c03,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/fa7847351bcc95e0ebac5260d9e23b3ee53044be797f0e266745a6dda1096c03 by 1 IP(s)
+sha256,d9302ff54871ce9e5a69a2da2587f9d278887d7be9ea716c617718924a10e4ac,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/d9302ff54871ce9e5a69a2da2587f9d278887d7be9ea716c617718924a10e4ac by 1 IP(s)
+sha256,9c0398db70d3d20a3e852edc96f77cbeaae9cc3eb4b214b8676dd6945316791c,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/9c0398db70d3d20a3e852edc96f77cbeaae9cc3eb4b214b8676dd6945316791c by 1 IP(s)
+sha256,a8076d3d28d21e02012b20eaf7dbf75409a6277134439025f282e368e3305abf,,,,24,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/a8076d3d28d21e02012b20eaf7dbf75409a6277134439025f282e368e3305abf by 1 IP(s)
+sha256,6e27a517c97a354d11fa06b8373bc46d59fe3b7fb37658f1447eac1baedc1d63,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/6e27a517c97a354d11fa06b8373bc46d59fe3b7fb37658f1447eac1baedc1d63 by 1 IP(s)
+sha256,be76e0f68c834c2d34df4513663799c6de315a1051bb9362b388a51f198105c7,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/be76e0f68c834c2d34df4513663799c6de315a1051bb9362b388a51f198105c7 by 1 IP(s)
+sha256,223b73a84d49cfe1908be5c016f46b17ac751f06ce3265a98632629451ab7b1e,,,,2,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/223b73a84d49cfe1908be5c016f46b17ac751f06ce3265a98632629451ab7b1e by 1 IP(s)
+sha256,2926492f38f0792c91b2a82910550565e44c8040df982d8af4b46f0b96e7231b,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/2926492f38f0792c91b2a82910550565e44c8040df982d8af4b46f0b96e7231b by 1 IP(s)
+sha256,8dc7893b94cfbe6daafa0bd1c7458675f8492b402a49344f4dacc0576871f1c6,,,,1,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/8dc7893b94cfbe6daafa0bd1c7458675f8492b402a49344f4dacc0576871f1c6 by 1 IP(s)
+sha256,b90fbe43ac36f9acb7dca057539362bcdf311211f5db0d976ad4eaf93a36c054,,,,3,file uploaded over SSH/SCP as /home/cowrie/cowrie/dl/b90fbe43ac36f9acb7dca057539362bcdf311211f5db0d976ad4eaf93a36c054 by 1 IP(s)
